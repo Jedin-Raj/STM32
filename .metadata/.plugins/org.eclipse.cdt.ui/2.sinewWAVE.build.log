@@ -1,0 +1,10 @@
+15:38:01 **** Incremental Build of configuration Debug for project 2.sinewWAVE ****
+make -j16 all 
+arm-none-eabi-size  2.sinewWAVE.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8176	    524	   1644	  10344	   2868	2.sinewWAVE.elf
+Finished building: default.size.stdout
+ 
+
+15:38:02 Build Finished. 0 errors, 0 warnings. (took 205ms)
+

@@ -1,0 +1,15 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1.pwm_breath Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:pwm_breath Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2.adc Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2.sinewWAVE Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:3.intr Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:3.pi controller Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:3.pwmintr Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:4.oscillloscope Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:6.i2c Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:7.ptc temperature Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:8.SPI Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:_1.1 Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:blink Debug
+eclipse.preferences.version=1
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1.pwm_breath\ Debug/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:1.pwm_breath\ Debug/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2.adc\ Debug/activeLaunchMode=run
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2.adc\ Debug/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:2.sinewWAVE\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:3.intr\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:_1.1\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:_1.1\ Debug/activeLaunchTarget=null\:---
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:blink\ Debug/activeLaunchMode=debug
+org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:pwm_breath\ Debug/activeLaunchMode=debug

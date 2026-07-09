@@ -1,0 +1,10 @@
+16:50:53 **** Incremental Build of configuration Debug for project 6.i2c ****
+make -j16 all 
+arm-none-eabi-size  6.i2c.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9540	     12	   1676	  11228	   2bdc	6.i2c.elf
+Finished building: default.size.stdout
+ 
+
+16:50:54 Build Finished. 0 errors, 0 warnings. (took 361ms)
+

@@ -1,0 +1,10 @@
+11:22:57 **** Incremental Build of configuration Debug for project 7.ptc temperature ****
+make -j16 all 
+arm-none-eabi-size  7.ptc\ temperature.elf 
+   text	   data	    bss	    dec	    hex	filename
+   9176	     12	   1636	  10824	   2a48	7.ptc temperature.elf
+Finished building: default.size.stdout
+ 
+
+11:22:57 Build Finished. 0 errors, 0 warnings. (took 270ms)
+

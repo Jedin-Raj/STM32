@@ -1,0 +1,10 @@
+15:16:51 **** Incremental Build of configuration Debug for project 4.oscillloscope ****
+make -j16 all 
+arm-none-eabi-size  4.oscillloscope.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15100	     92	   3188	  18380	   47cc	4.oscillloscope.elf
+Finished building: default.size.stdout
+ 
+
+15:16:51 Build Finished. 0 errors, 0 warnings. (took 136ms)
+

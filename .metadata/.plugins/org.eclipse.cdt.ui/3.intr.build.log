@@ -1,0 +1,10 @@
+11:41:47 **** Incremental Build of configuration Debug for project 3.intr ****
+make -j16 all 
+arm-none-eabi-size  3.intr.elf 
+   text	   data	    bss	    dec	    hex	filename
+   7256	     12	   1620	   8888	   22b8	3.intr.elf
+Finished building: default.size.stdout
+ 
+
+11:41:47 Build Finished. 0 errors, 0 warnings. (took 197ms)
+
